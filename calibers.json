@@ -1363,7 +1363,7 @@
     "neck_diameter_mm": 8.6,
     "max_pressure_bar": 3650,
     "pmax_cip_bar": 3650,
-    "pmax_saami_bar": null,
+    "pmax_saami_bar": 3378,
     "case_volume_cm3": 3.09,
     "primer_type": "Large Rifle",
     "intro_year": 1888,
