@@ -82,10 +82,10 @@
     },
     "22_lr": {
       "volume_utile_gr": 4.4,
-      "source": "G. Kolbe, A Ballistics Handbook, Newcastleton, Pisces Press, 2000, chap. 6 « .22LR Rimfire Ballistics », section « Internal Ballistics » (p. 601 ou 602 : page non confirmée)",
-      "citation": "a capacity of 4.4 grains of water with the bullet seated. (4.9 grains of water with no bullet.) ; chap. 9 : « A Case Volume of 4.4 grains with a Powder Charge of 1.2 grains »",
+      "source": "G. Kolbe, A Ballistics Handbook, Newcastleton, Pisces Press, 2000, chap. 6 « .22LR Rimfire Ballistics », section « Internal Ballistics », p. 602",
+      "citation": "a capacity of 4.4 grains of water with the bullet seated. (4.9 grains of water with no bullet.) ; p. 604 (équations du chap. 9) : « A Case Volume of 4.4 grains with a Powder Charge of 1.2 grains »",
       "nature": "volume sous la balle publié (livre de balistique)",
-      "note": "Lu dans les extraits de la recherche plein texte de l'Internet Archive (ballisticshandbo0000geof, en prêt contrôlé), pas sur la page entière. Les 0,36 cm³ saisis auparavant (5,6 gr) dépassaient même l'étui vide de Kolbe (4,9 gr)."
+      "note": "Lu d'abord dans les extraits de la recherche plein texte de l'Internet Archive (ballisticshandbo0000geof, en prêt contrôlé), puis relu sur les pages entières le 2026-12-12. Les 0,36 cm³ saisis auparavant (5,6 gr) dépassaient même l'étui vide de Kolbe (4,9 gr)."
     }
   }
 }
